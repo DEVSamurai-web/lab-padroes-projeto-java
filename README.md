@@ -1,6 +1,6 @@
 # API de Banco em Java puro
 
-Fiz este projeto no Lab de Padrões de Projeto da DIO. É uma API de banco simples, sem framework, só com o que vem no Java.
+Projeto do Lab de Padrões de Projeto da DIO. É uma API de banco simples, sem framework, só com o que vem no Java.
 
 ## Padrões usados
 
@@ -41,4 +41,4 @@ O Singleton foi o mais simples de entender: o construtor é privado, então só 
 
 obs:. ## Sobre o desenvolvimento
 
-O código deste projeto teve partes  geradas com ajuda do Claude (IA), e eu montei o repositório e estudei a estrutura dos padrões Singleton, Strategy e Facade.
+O código deste projeto foi gerado com ajuda do Claude (IA), e eu montei o repositório e estudei a estrutura dos padrões Singleton, Strategy e Facade.
