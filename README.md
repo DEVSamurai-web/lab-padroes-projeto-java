@@ -38,3 +38,7 @@ curl -X POST localhost:8080/contas -d '{"titular":"Neto","tipo":"corrente","sald
 ## O que aprendi
 
 O Singleton foi o mais simples de entender: o construtor é privado, então só existe uma instância do repositório. O Strategy me fez entender que dá para trocar uma regra (a tarifa de cada tipo de conta) sem mexer no resto do código.
+
+obs:. ## Sobre o desenvolvimento
+
+O código deste projeto teve partes  geradas com ajuda do Claude (IA), e eu montei o repositório e estudei a estrutura dos padrões Singleton, Strategy e Facade.
